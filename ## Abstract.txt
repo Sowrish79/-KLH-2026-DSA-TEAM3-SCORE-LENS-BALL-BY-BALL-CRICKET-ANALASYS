@@ -1,0 +1,11 @@
+## Abstract
+
+ScoreLens is a cricket analysis project that processes ball-by-ball cricket data to identify scoring patterns, player performance, and match situations using Data Structures and Algorithms (DSA).
+
+The system analyzes important match details such as runs scored, overs, wickets, batter performance, and team scoring patterns. It uses different DSA techniques to calculate player statistics, identify partnerships, track scoring momentum, estimate target scores, and generate leaderboards.
+
+The project focuses on implementing and comparing different algorithmic approaches, including brute-force and optimized solutions, to understand their time and space complexities. It incorporates concepts such as arrays, strings, searching, sorting, recursion, dynamic programming, greedy algorithms, sliding windows, two pointers, linked lists, stacks, and queues.
+
+The main objective of ScoreLens is to demonstrate how DSA concepts can be applied to a real-world cricket scenario while improving problem-solving skills, algorithm efficiency, and analytical thinking.
+
+The project can be implemented using Java, Python, or C++ and can be extended in the future with advanced features such as partnership analysis, scoring-rate streaks, and more detailed match statistics.
